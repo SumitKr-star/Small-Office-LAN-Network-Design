@@ -52,7 +52,7 @@ All PCs are connected to the central switch, which is connected to the router.
 | PC4 | 192.168.1.6 | 255.255.255.0 |
 
 In this project, the default gateway is:
-192.168.1.1
+192.168.2.1
 
 ## 🧪 Testing & Verification
 
