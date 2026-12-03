@@ -63,6 +63,8 @@ Example:
 ```bash
 ping 192.168.1.3
 ```
+<br>
+Also connectivity is tested by send messages one to another. 
 
 Successful replies indicate that the devices can communicate over the network.
 
