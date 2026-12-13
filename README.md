@@ -86,11 +86,5 @@ Successful replies indicate that the devices can communicate over the network.
 - Add wireless connectivity.
 - Configure basic network security.
 
-## 👨‍💻 Project Status
-
-**Status:** Complete without Future Improvements
-
-This project is part of my practical learning journey in Computer Networking and Cybersecurity.
-
 ---
 **Learning Focus:** Networking Fundamentals | Cisco Packet Tracer | Hands-on Practice
