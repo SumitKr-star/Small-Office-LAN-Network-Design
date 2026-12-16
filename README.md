@@ -60,7 +60,7 @@ Network connectivity is tested using the `ping` command from the PC command prom
 
 Example:
 
-```bash
+```
 ping 192.168.1.3
 ```
 <br>
